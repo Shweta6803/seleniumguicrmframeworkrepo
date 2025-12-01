@@ -18,7 +18,7 @@ public class baseclass {
 		 s =new   ExtentSparkReporter("./Advancereport/report.html");
 		   s.config().setDocumentTitle("CRM Test Suite Results");
 		   s.config().setReportName("CRM REport");
-		   s.config().setTheme(Theme.DARK);
+		   s.config().setTheme(Theme.WHITE);
 		   // add environment information
 		    s1=new ExtentReports();
 		   s1.attachReporter(s);
